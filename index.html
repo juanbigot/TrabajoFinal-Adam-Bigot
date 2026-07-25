@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuro del Parque Saavedra</title>
+    <link rel="stylesheet" href="miestilo.css">
+    <link rel="icon" type="image/png" href="imgs/Logo.png">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-contenedor">
+            <div class="header-marca">
+                <div class="logo">
+                    <img src="imgs/Logo.png" alt="Logo Vecinos Parque Saavedra">
+                </div>
+                <span class="header-nombre">Vecinos Autoconvocados<br>Parque Saavedra</span>
+            </div>
+            <nav class="header-nav">
+                <a href="#historia" class="nav">Historia</a>
+                <a href="#proyecto" class="nav">Proyecto</a>
+                <a href="#noticias" class="nav">Noticias</a>
+                <a href="#formulario" class="nav">Formulario</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-contenedor">
+            <div class="hero-caja">
+                <h1 class="title hero-titulo">El futuro del Parque Saavedra está en nuestras manos</h1>
+                <p class="p hero-bajada">
+                    Vecinos autoconvocados nos unimos para informar, debatir y compartir opiniones sobre el nuevo
+                    proyecto de reformas de la Municipalidad en nuestro querido parque.
+                </p>
+                <a href="#formulario" class="botonA botonA-hero">Sumá tu opinión</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="pagina-principal">
+
+        <section id="historia" class="seccion historia">
+            <div class="historia-texto-izq">
+                <h2 class="subtitu">Historia del parque</h2>
+                <p class="p">
+                    Diseñado en el plano original de la ciudad de La Plata e inaugurado formalmente en 1902, el Parque
+                    Saavedra es uno de los espacios verdes urbanos más antiguos y extensos de la región. Con una
+                    superficie de casi 14 hectáreas, su trazado original destaca por el gran lago central y una
+                    forestación diversa que incluye especies centenarias.
+                </p>
+            </div>
+            <div class="historia-img-der">
+                <div class="img-bloque">
+                    <img src="imgs/im_parque_viejo.jpg" alt="Foto histórica del Parque Saavedra">
+                </div>
+            </div>
+        </section>
+
+        <section id="proyecto" class="seccion pyp">
+            <div class="pyp-img-izq">
+                <div class="img-bloque">
+                    <img src="imgs/im_planos.jpg" alt="Planos del proyecto de remodelación">
+                </div>
+            </div>
+            <div class="pyp-texto-der">
+                <h2 class="subtitu">Las reformas bajo una lupa</h2>
+                <p class="p">
+                    La controversia por el proyecto surge porque, aunque busca recuperar y ampliar los espacios verdes,
+                    muchos vecinos y organizaciones cuestionan algunos cambios. Entre las principales críticas se
+                    encuentran la reducción de calles y espacios de estacionamiento, el posible impacto en la
+                    circulación y el acceso a instituciones cercanas, además de dudas sobre la preservación del
+                    patrimonio y del arbolado histórico. Sus defensores sostienen que la obra mejorará el parque y
+                    generará un espacio público más amplio, accesible y seguro.
+                </p>
+            </div>
+        </section>
+
+        <section id="noticias" class="seccion noticias">
+            <h2 class="subtitu titulo-seccion">Noticias relacionadas</h2>
+
+            <div class="grilla-noticias">
+
+                <article class="noti">
+                    <a href="https://www.0221.com.ar/la-plata/parque-saavedra-once-empresas-presentaron-ofertas-hacer-las-obras-remodelacion-y-ampliacion-n129463">
+                        <img src="imgs/im_noti_1.jpg" alt="Noticia 1" class="noti-imagen">
+                    </a>
+                    <p class="noti-titulo">Parque Saavedra: once empresas presentaron ofertas para las obras</p>
+                </article>
+
+                <article class="noti">
+                    <a href="https://www.eldia.com/la-ciudad/en-fotos-el-proyecto-de-remodelacion-del-parque-saavedra-impacto-ambiental-y-transito-las-claves-la-ciudad_1779887880">
+                        <img src="imgs/im_noti_2.jpg" alt="Noticia 2" class="noti-imagen">
+                    </a>
+                    <p class="noti-titulo">El proyecto de remodelación: impacto ambiental y tránsito</p>
+                </article>
+
+                <article class="noti">
+                    <a href="https://www.puntocapitalnoticias.com/utn-la-plata-participara-con-tecnologia-en-la-remodelacion-del-parque-saavedra/">
+                        <img src="imgs/im_noti_3.jpg" alt="Noticia 3" class="noti-imagen">
+                    </a>
+                    <p class="noti-titulo">La UTN La Plata participará con tecnología en la remodelación</p>
+                </article>
+
+                <article class="noti noti-extra">
+                    <a href="https://www.eldia.com/la-ciudad/el-parque-saavedra-en-el-ojo-de-los-vecinos-revelan-los-resultados-de-la-consulta-publica-la-ciudad_1781174520">
+                        <img src="imgs/im_noti_4.jpg" alt="Noticia 4" class="noti-imagen">
+                    </a>
+                    <p class="noti-titulo">El Parque Saavedra en el ojo de los vecinos: resultados de la consulta</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="formulario" class="seccion formulario">
+            <h2 class="subtitu titulo-seccion titulo-centrado">Sumá tu opinión</h2>
+
+            <div class="form">
+                <div class="form-field">
+                    <input type="text" class="form-entrada" placeholder="Tu nombre">
+                </div>
+
+                <div class="form-field">
+                    <select class="form-entrada form-select">
+                        <option value="" disabled selected>¿Sos vecino/a?</option>
+                        <option value="si">Sí, soy vecino/a</option>
+                        <option value="no">No soy vecino/a</option>
+                    </select>
+                </div>
+
+                <div class="form-field form-field-ancho">
+                    <textarea class="form-entrada form-textarea" placeholder="Tu comentario sobre el parque..."></textarea>
+                </div>
+
+                <div class="form-boton">
+                    <button type="button" class="botonA" onclick="document.getElementById('miPopup').showModal()">
+                        Enviar comentario
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion comentarios">
+            <h2 class="subtitu titulo-seccion">Comentarios de la comunidad</h2>
+
+            <article class="coment">
+                <div class="coment-autor">
+                    <strong>Jorge</strong>
+                    <span class="etiqueta etiqueta-vecino">Vecino</span>
+                </div>
+                <p class="p coment-texto">
+                    Me preocupa mucho el tema de las reformas si van a sacar espacios verdes o árboles nativos. El
+                    parque ya es hermoso como está, necesita mantenimiento urgente de las luminarias y la limpieza,
+                    pero no que lo llenen de cemento ni que alteren su fisonomía histórica.
+                </p>
+            </article>
+
+            <article class="coment">
+                <div class="coment-autor">
+                    <strong>Sandra</strong>
+                    <span class="etiqueta etiqueta-no-vecino">No vecina</span>
+                </div>
+                <p class="p coment-texto">
+                    No vivo en el barrio pero voy seguido los fines de semana a andar en bici. Ojalá consideren
+                    ensanchar las bicisendas, pero sin descuidar el espacio para los peatones y los chicos.
+                </p>
+            </article>
+
+            <article class="coment">
+                <div class="coment-autor">
+                    <strong>Miriam</strong>
+                    <span class="etiqueta etiqueta-vecino">Vecina</span>
+                </div>
+                <p class="p coment-texto">
+                    Es clave que nos organicemos como vecinos autoconvocados para exigir una audiencia pública.
+                    Queremos ver los planos definitivos detallados y que la Municipalidad escuche nuestro proyecto
+                    alternativo antes de que empiecen a romper todo.
+                </p>
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-contenedor">
+            <div class="footer-info">
+                <strong class="footer-nombre">Vecinos Autoconvocados — Parque Saavedra</strong>
+                <p class="p">Defendiendo y cuidando nuestro espacio verde entre todos.</p>
+            </div>
+            <nav class="footer-nav">
+                <a href="#historia" class="footer-link">Historia</a>
+                <a href="#proyecto" class="footer-link">Proyecto</a>
+                <a href="#noticias" class="footer-link">Noticias</a>
+                <a href="#formulario" class="footer-link">Formulario</a>
+            </nav>
+            <p class="p footer-contacto">
+                <a href="mailto:vecinosparquesaavedra@gmail.com" class="footer-link">vecinosparquesaavedra@gmail.com</a>
+            </p>
+        </div>
+        <p class="footer-copy">© 2026 — La Plata, Buenos Aires</p>
+    </footer>
+
+    <dialog id="miPopup" class="popup">
+        <p class="subtitu">¡Comentario enviado!</p>
+        <p class="p">Gracias por sumarte a la conversación.</p>
+        <button type="button" class="botonA" onclick="document.getElementById('miPopup').close()">Aceptar</button>
+    </dialog>
+
+</body>
+</html>
