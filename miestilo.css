@@ -241,7 +241,6 @@ img {
 }
 
 .hero-contenedor {
-    /* Grid de 12 columnas */
     display: grid;
     grid-template-columns: repeat(12, 1fr);
     column-gap: var(--espaciado-md);
@@ -314,7 +313,7 @@ img {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: var(--espaciado-lg);
-    container-type: inline-size;  /* habilita container queries */
+    container-type: inline-size;  
     container-name: grilla;
 }
 
